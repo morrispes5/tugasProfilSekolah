@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jurusan SMK Bakti Idata. Ketahui lebih lanjut mengenai program keahlian kami: Teknik Komputer & Jaringan, Rekayasa Perangkat Lunak, dan Multimedia.">
+    <title>Jurusan | SMK Bakti Idata</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fa-solid fa-graduation-cap me-2 text-warning fs-3"></i>
+                <span>SMK BAKTI IDATA</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" id="nav-home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profil.html" id="nav-profil">Profil Sekolah</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="jurusan.html" id="nav-jurusan">Jurusan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html" id="nav-kontak">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-section py-5 d-flex align-items-center" style="min-height: 40vh; padding-top: 120px !important;">
+        <div class="container text-center hero-content fade-in-up">
+            <h1 class="hero-title mb-3">Jurusan / Kompetensi Keahlian</h1>
+            <p class="lead text-white-50 max-w-2xl mx-auto">Kami menyediakan 3 pilihan jurusan unggulan yang dikembangkan secara selaras dengan industri teknologi modern.</p>
+        </div>
+    </section>
+
+    <!-- Interactive Tabs Section -->
+    <section class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="row g-4">
+                <!-- Sidebar Navigation (jQuery Trigger) -->
+                <div class="col-lg-4 fade-in-up">
+                    <div class="p-3 bg-light rounded-4 shadow-sm border">
+                        <h5 class="fw-bold mb-3 px-2 text-dark">Pilih Jurusan:</h5>
+                        <div class="nav flex-column nav-pills jurusan-tab-nav" role="tablist" aria-orientation="vertical">
+                            <button class="nav-link active jurusan-btn text-start p-3 d-flex align-items-center justify-content-between" data-target="tkj-detail" type="button">
+                                <span><i class="fa-solid fa-network-wired me-2 text-primary"></i>Teknik Komputer & Jaringan (TKJ)</span>
+                                <i class="fa-solid fa-chevron-right text-muted small"></i>
+                            </button>
+                            <button class="nav-link jurusan-btn text-start p-3 d-flex align-items-center justify-content-between" data-target="rpl-detail" type="button">
+                                <span><i class="fa-solid fa-code me-2 text-success"></i>Rekayasa Perangkat Lunak (RPL)</span>
+                                <i class="fa-solid fa-chevron-right text-muted small"></i>
+                            </button>
+                            <button class="nav-link jurusan-btn text-start p-3 d-flex align-items-center justify-content-between" data-target="multimedia-detail" type="button">
+                                <span><i class="fa-solid fa-palette me-2 text-warning"></i>Multimedia / DKV</span>
+                                <i class="fa-solid fa-chevron-right text-muted small"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detail Content Section (jQuery Animated Switch) -->
+                <div class="col-lg-8 fade-in-up">
+                    <div class="custom-card p-4 h-100 bg-white border">
+                        
+                        <!-- TKJ DETAIL -->
+                        <div class="jurusan-detail-content" id="tkj-detail">
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="bg-primary text-white rounded-4 p-3 me-3">
+                                    <i class="fa-solid fa-network-wired fs-3"></i>
+                                </div>
+                                <div>
+                                    <span class="badge bg-primary-subtle text-primary badge-custom mb-1">TKJ</span>
+                                    <h3 class="fw-bold mb-0 text-dark">Teknik Komputer & Jaringan</h3>
+                                </div>
+                            </div>
+                            <h5 class="fw-bold mb-2 italic text-muted">"Membangun Infrastruktur Jaringan Masa Depan"</h5>
+                            <p class="text-muted leading-relaxed">Kompetensi keahlian Teknik Komputer dan Jaringan membekali siswa dengan pemahaman mendalam tentang infrastruktur perangkat keras dan jaringan komunikasi. Kurikulum diarahkan pada penguasaan instalasi, perakitan, administrasi server, keamanan siber, dan troubleshooting.</p>
+                            
+                            <div class="row g-4 mt-2">
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold text-dark mb-3"><i class="fa-solid fa-graduation-cap text-primary me-2"></i>Materi Unggulan:</h6>
+                                    <ul class="list-unstyled text-muted small">
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>Dasar Jaringan & Subnetting</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>Instalasi Server (Linux & Windows)</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>Manajemen Router MikroTik</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>Cyber Security Essentials</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold text-dark mb-3"><i class="fa-solid fa-briefcase text-primary me-2"></i>Prospek Karir:</h6>
+                                    <ul class="list-unstyled text-muted small">
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>Network Engineer</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>System Administrator</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>IT Helpdesk & Support</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i>Cloud Administrator</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- RPL DETAIL -->
+                        <div class="jurusan-detail-content" id="rpl-detail" style="display: none;">
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="bg-success text-white rounded-4 p-3 me-3">
+                                    <i class="fa-solid fa-code fs-3"></i>
+                                </div>
+                                <div>
+                                    <span class="badge bg-success-subtle text-success badge-custom mb-1">RPL</span>
+                                    <h3 class="fw-bold mb-0 text-dark">Rekayasa Perangkat Lunak</h3>
+                                </div>
+                            </div>
+                            <h5 class="fw-bold mb-2 italic text-muted">"Menulis Baris Kode, Mengubah Dunia"</h5>
+                            <p class="text-muted leading-relaxed">Jurusan Rekayasa Perangkat Lunak berfokus pada desain dan pengembangan program komputer. Siswa dididik untuk menguasai siklus pembuatan perangkat lunak dari analisis kebutuhan, penulisan kode (coding), pengujian, hingga integrasi database.</p>
+                            
+                            <div class="row g-4 mt-2">
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold text-dark mb-3"><i class="fa-solid fa-graduation-cap text-success me-2"></i>Materi Unggulan:</h6>
+                                    <ul class="list-unstyled text-muted small">
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Web Development (HTML, CSS, JS, PHP)</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Object-Oriented Programming (Java / C#)</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Database Management (SQL/MySQL)</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Mobile App Development (Android Studio)</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold text-dark mb-3"><i class="fa-solid fa-briefcase text-success me-2"></i>Prospek Karir:</h6>
+                                    <ul class="list-unstyled text-muted small">
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Web / Front-End Developer</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Software Engineer</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Database Administrator</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>IT Consultant</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- MULTIMEDIA DETAIL -->
+                        <div class="jurusan-detail-content" id="multimedia-detail" style="display: none;">
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="bg-warning text-dark rounded-4 p-3 me-3">
+                                    <i class="fa-solid fa-palette fs-3"></i>
+                                </div>
+                                <div>
+                                    <span class="badge bg-warning-subtle text-warning badge-custom mb-1">Multimedia</span>
+                                    <h3 class="fw-bold mb-0 text-dark">Multimedia (DKV)</h3>
+                                </div>
+                            </div>
+                            <h5 class="fw-bold mb-2 italic text-muted">"Kreativitas Visual Tanpa Batas"</h5>
+                            <p class="text-muted leading-relaxed">Kompetensi Multimedia melatih keahlian visual siswa dalam mendesain materi promosi, editing video, animasi digital, hingga teknik pengambilan gambar (fotografi dan videografi). Mengarahkan potensi kreatif siswa menjadi karya digital bernilai tinggi.</p>
+                            
+                            <div class="row g-4 mt-2">
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold text-dark mb-3"><i class="fa-solid fa-graduation-cap text-warning me-2"></i>Materi Unggulan:</h6>
+                                    <ul class="list-unstyled text-muted small">
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>Desain Grafis (Photoshop & Illustrator)</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>Editing Video (Premiere Pro & After Effects)</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>Fotografi & Videografi Studio</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>Animasi 2D dan 3D</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold text-dark mb-3"><i class="fa-solid fa-briefcase text-warning me-2"></i>Prospek Karir:</h6>
+                                    <ul class="list-unstyled text-muted small">
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>Graphic Designer</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>Video Editor & Content Creator</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>UI/UX Designer</li>
+                                        <li class="mb-2"><i class="fa-solid fa-check text-warning me-2"></i>Animator</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 text-white-50">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="d-flex align-items-center mb-3 text-white">
+                        <i class="fa-solid fa-graduation-cap me-2 text-warning fs-3"></i>
+                        <span class="fw-bold fs-4">SMK BAKTI IDATA</span>
+                    </div>
+                    <p class="mb-4">Sekolah menengah kejuruan swasta terakreditasi A yang berfokus menghasilkan lulusan kompeten siap kerja dan berkarakter.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-5"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="fs-5"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="fs-5"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 ms-lg-auto">
+                    <h5 class="text-white mb-3 fw-bold">Navigasi</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="profil.html">Profil Sekolah</a></li>
+                        <li class="mb-2"><a href="jurusan.html">Jurusan</a></li>
+                        <li class="mb-2"><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-3 fw-bold">Alamat & Kontak</h5>
+                    <ul class="list-unstyled mb-0 text-white-50">
+                        <li class="mb-3 d-flex align-items-start">
+                            <i class="fa-solid fa-map-marker-alt me-2 mt-1 text-warning"></i>
+                            <span>Jl. Melati No.25, RT.13/RW.10, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan, DKI Jakarta 12430</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-center">
+                            <i class="fa-solid fa-phone me-2 text-warning"></i>
+                            <span>(021) 12345678</span>
+                        </li>
+                        <li class="d-flex align-items-center">
+                            <i class="fa-solid fa-envelope me-2 text-warning"></i>
+                            <span>info@smkbaktiidata.sch.id</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2026 SMK Bakti Idata. Hak Cipta Dilindungi.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 text-white-50">Dibuat dengan <i class="fa-solid fa-heart text-danger"></i> untuk Tugas PW</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle JS with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Custom Script -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
